@@ -46,13 +46,15 @@ skill in the Microsoft 365 Admin Center:
 
 ![Text Humanizer plugin and skill in Microsoft 365 Admin Center](./assets/admin-center.png)
 
-### SharePoint Site skills
+### Copilot in SharePoint
 
-The following screenshot shows Text Humanizer enabled as a SharePoint site
-skill. See the [manual test cases](./tests/cases.md) for installation and
-validation guidance.
+Text Humanizer can appear under Enterprise skills in the Copilot panel. Open
+the panel's **...** menu, select **Plugins**, and enable Text Humanizer when
+available. Check the skill indicator in the response to confirm it was used.
+See the [manual test cases](./tests/cases.md) for installation and validation
+guidance.
 
-![Text Humanizer enabled in the SharePoint Site skills list](./assets/sharepoint-site-skills.png)
+![Text Humanizer listed under Enterprise skills in Copilot in SharePoint](./assets/sharepoint-enterprise-skills.png)
 
 ## Contributors 👨‍💻
 

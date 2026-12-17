@@ -56,6 +56,11 @@ guidance.
 
 ![Text Humanizer listed under Enterprise skills in Copilot in SharePoint](./assets/sharepoint-enterprise-skills.png)
 
+For example, ask Copilot to use Text Humanizer to review the current page and
+return a revision without updating it:
+
+![SharePoint page text and a suggested revision in the Copilot panel](./assets/sharepoint-page-example.png)
+
 ## Contributors 👨‍💻
 
 [Laurent Sittler](https://github.com/Laul0)

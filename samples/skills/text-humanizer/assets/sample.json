@@ -33,6 +33,12 @@
         "order": 300,
         "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/sharepoint-enterprise-skills.png",
         "alt": "Text Humanizer listed under Enterprise skills in Copilot in SharePoint"
+      },
+      {
+        "type": "image",
+        "order": 400,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/sharepoint-page-example.png",
+        "alt": "SharePoint page text and a suggested revision in the Copilot panel"
       }
     ],
     "authors": [

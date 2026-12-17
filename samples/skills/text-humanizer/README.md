@@ -30,7 +30,7 @@ default, it returns only the edited text. You can also request a light edit,
 full rewrite, review without rewriting, comparison, subjective style score, or
 voice matching. Voice matching requires a representative writing sample.
 
-The skill is limited to French and English. Its style score is subjective and
+The skill is currently limited to French and English. Its style score is subjective and
 does not identify whether text was written by a person or AI. Review the
 result before using it, especially where factual or technical accuracy
 matters. Do not submit confidential or sensitive text without considering
@@ -38,13 +38,6 @@ your organization's policies.
 
 Editorial diagnostics are independently adapted from
 [blader/humanizer](https://github.com/blader/humanizer).
-
-### Microsoft 365 Admin Center
-
-The following screenshot shows the installed Text Humanizer plugin and its
-skill in the Microsoft 365 Admin Center:
-
-![Text Humanizer plugin and skill in Microsoft 365 Admin Center](./assets/admin-center.png)
 
 ### Copilot in SharePoint
 

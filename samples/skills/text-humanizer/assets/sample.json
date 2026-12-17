@@ -1,0 +1,58 @@
+[
+  {
+    "name": "copilotprompts-skill-text-humanizer",
+    "source": "pnp",
+    "title": "Text Humanizer for GitHub Copilot",
+    "shortDescription": "Edit French or English prose for clarity and natural voice while preserving the writer's meaning.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
+    "longDescription": [
+      "A bilingual editing skill for human-written or AI-generated prose. It supports light edits, full rewrites, review-only feedback, comparisons, subjective style scores, and voice matching while preserving the writer's meaning. Install SKILL.md and the complete references folder in your repository's .github/skills/text-humanizer/ directory."
+    ],
+    "creationDateTime": "2026-12-17",
+    "updateDateTime": "2026-12-17",
+    "products": [
+      "GitHub Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/demo.png",
+        "alt": "Text Humanizer comparing style scores in Microsoft 365 Copilot Chat"
+      },
+      {
+        "type": "image",
+        "order": 200,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/admin-center.png",
+        "alt": "Text Humanizer plugin and skill in Microsoft 365 Admin Center"
+      },
+      {
+        "type": "image",
+        "order": 300,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/sharepoint-site-skills.png",
+        "alt": "Text Humanizer enabled in the SharePoint Site skills list"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "Laul0",
+        "pictureUrl": "https://github.com/Laul0.png",
+        "name": "Laurent Sittler"
+      }
+    ],
+    "references": [
+      {
+        "name": "GitHub Copilot",
+        "description": "GitHub Copilot",
+        "url": "https://copilot.github.com/"
+      },
+      {
+        "name": "Humanizer",
+        "description": "Inspiration for bilingual editorial diagnostics",
+        "url": "https://github.com/blader/humanizer"
+      }
+    ]
+  }
+]

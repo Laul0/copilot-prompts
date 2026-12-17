@@ -2,17 +2,17 @@
   {
     "name": "copilotprompts-skill-text-humanizer",
     "source": "pnp",
-    "title": "Text Humanizer for GitHub Copilot",
+    "title": "Text Humanizer for Microsoft 365 Copilot",
     "shortDescription": "Edit French or English prose for clarity and natural voice while preserving the writer's meaning.",
     "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
     "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
     "longDescription": [
-      "A bilingual editing skill for human-written or AI-generated prose. It supports light edits, full rewrites, review-only feedback, comparisons, subjective style scores, and voice matching while preserving the writer's meaning. Install SKILL.md and the complete references folder in your repository's .github/skills/text-humanizer/ directory."
+      "A bilingual editing skill for human-written or AI-generated prose in Microsoft 365 Copilot. It supports light edits, full rewrites, review-only feedback, comparisons, subjective style scores, and voice matching while preserving the writer's meaning. Upload a ZIP containing SKILL.md and the complete references folder to Copilot Chat."
     ],
     "creationDateTime": "2026-12-17",
     "updateDateTime": "2026-12-17",
     "products": [
-      "GitHub Copilot"
+      "Microsoft 365 Copilot"
     ],
     "metadata": [],
     "thumbnails": [
@@ -50,9 +50,9 @@
     ],
     "references": [
       {
-        "name": "GitHub Copilot",
-        "description": "GitHub Copilot",
-        "url": "https://copilot.github.com/"
+        "name": "Build skills for Microsoft 365 Copilot Chat",
+        "description": "Microsoft documentation for creating and uploading Copilot Chat skills",
+        "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/build-copilot-chat-skills"
       },
       {
         "name": "Humanizer",

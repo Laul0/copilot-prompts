@@ -1,4 +1,4 @@
-# Text Humanizer for GitHub Copilot
+# Text Humanizer
 
 ![Text Humanizer comparing style scores in Microsoft 365 Copilot Chat](./assets/demo.png)
 
@@ -30,11 +30,11 @@ default, it returns only the edited text. You can also request a light edit,
 full rewrite, review without rewriting, comparison, subjective style score, or
 voice matching. Voice matching requires a representative writing sample.
 
-The skill is currently limited to French and English. Its style score is subjective and
-does not identify whether text was written by a person or AI. Review the
-result before using it, especially where factual or technical accuracy
-matters. Do not submit confidential or sensitive text without considering
-your organization's policies.
+The skill is currently limited to French and English. Its style score is
+subjective and does not identify whether text was written by a person or AI.
+Review the result before using it, especially where factual or technical
+accuracy matters. Do not submit confidential or sensitive text without
+considering your organization's policies.
 
 Editorial diagnostics are independently adapted from
 [blader/humanizer](https://github.com/blader/humanizer).
@@ -66,15 +66,17 @@ Version|Date|Comments
 
 ## Instructions 📝
 
-1. Copy [`SKILL.md`](./SKILL.md) and the entire
-   [`references`](./references/) folder into your repository's
-   `.github/skills/text-humanizer/` folder.
-2. Open the repository in Visual Studio Code and start GitHub Copilot Chat in
-   an environment that supports agent skills.
-3. Ask *"Make this sound natural"* or *"Humanise ce texte"* and provide the
-   text. For voice matching, also provide a representative writing sample.
-4. Review the result against the original. See the [manual test cases](./tests/cases.md)
-   for examples of supported modes and checks.
+1. Create a ZIP containing [`SKILL.md`](./SKILL.md) at its root and the entire
+   [`references`](./references/) folder beside it. Do not include an enclosing
+   `text-humanizer` folder.
+2. In [Microsoft 365 Copilot Chat](https://copilot.cloud.microsoft/chat),
+   select **Plugins > Add > Upload** and upload the ZIP.
+3. Select or enable Text Humanizer, then ask *"Use the text-humanizer skill to
+   make this sound natural"* and provide the text. For voice matching, also
+   provide a representative writing sample.
+4. Check the skill indicator to confirm it was used and review the result
+   against the original. See the [manual test cases](./tests/cases.md) for
+   examples of supported modes and checks.
 
 ### Customization 🚀
 
@@ -84,13 +86,15 @@ or regional variety when these are important.
 
 ## Prerequisites
 
-- [GitHub Copilot](https://copilot.github.com/) with access to agent skills
-- [Visual Studio Code](https://code.visualstudio.com/) with GitHub Copilot
+- [Microsoft 365 Copilot Chat](https://copilot.cloud.microsoft/chat) with
+  Microsoft Copilot Premium for direct skill upload
+- A tenant without Microsoft Purview Information Barriers for Copilot Chat
+  skills
 
-Availability and licensing depend on the Copilot product and account. The
-[manual test cases](./tests/cases.md) describe additional Microsoft 365
-surfaces and their prerequisites; installation on one surface does not verify
-availability on another.
+Availability, permissions and licensing vary by surface and organization. The
+[manual test cases](./tests/cases.md) describe other environments and their
+prerequisites; installation on one surface does not verify availability on
+another.
 
 ## Help
 
